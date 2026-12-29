@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#070a12" />
+<title>고객지원 · Support — Lucky Merge TD (운빨 합성 타워 디펜스)</title>
+<meta name="description" content="Lucky Merge TD(운빨 합성 타워 디펜스) 고객지원 — 문의 이메일, 자주 묻는 질문, 저장 데이터 초기화 방법 (한국어 · English)" />
+<style>
+  :root {
+    --bg: #05070d; --panel: #111a2c; --panel2: #16223a;
+    --line: #24344f; --gold: #fbbf24; --cyan: #38bdf8; --green: #4ade80;
+    --text: #e8eefc; --muted: #9fb0cf; --dim: #7d90b3; --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background:
+      radial-gradient(1100px 520px at 50% -160px, rgba(56,189,248,.14), transparent 60%),
+      radial-gradient(900px 420px at 100% 0%, rgba(251,191,36,.07), transparent 60%),
+      var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.72; font-size: 16px;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 28px 16px calc(40px + env(safe-area-inset-bottom)); }
+  header.top { text-align: center; padding: 14px 0 6px; }
+  .badge {
+    display: inline-block; font-size: 12px; letter-spacing: .08em; font-weight: 700;
+    color: var(--gold); border: 1px solid rgba(251,191,36,.45); border-radius: 999px;
+    padding: 4px 12px; background: rgba(251,191,36,.07);
+  }
+  h1 { font-size: 28px; line-height: 1.28; margin: 14px 0 6px; letter-spacing: -.01em; }
+  h1 .en { display: block; font-size: 18px; font-weight: 600; color: var(--muted); margin-top: 6px; }
+  .meta { color: var(--dim); font-size: 13.5px; margin: 6px 0 0; }
+  .langnav { display: flex; gap: 8px; justify-content: center; margin: 18px 0 6px; flex-wrap: wrap; }
+  .langnav a {
+    text-decoration: none; color: var(--text); font-weight: 700; font-size: 14px;
+    padding: 9px 16px; border-radius: 12px; background: var(--panel); border: 1px solid var(--line);
+    min-height: 44px; display: inline-flex; align-items: center;
+  }
+  .card {
+    background: linear-gradient(180deg, rgba(22,34,58,.9), rgba(17,26,44,.9));
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px 18px; margin-top: 18px;
+    box-shadow: 0 14px 40px rgba(0,0,0,.35);
+  }
+  h2 { font-size: 21px; margin: 0 0 4px; color: var(--gold); }
+  h2 small { display: block; font-size: 14px; color: var(--muted); font-weight: 600; margin-top: 2px; }
+  h3 { font-size: 17px; margin: 24px 0 8px; color: var(--text); }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0; padding-left: 20px; }
+  li { margin: 6px 0; }
+  a { color: var(--cyan); word-break: break-word; }
+  .contact {
+    background: rgba(74,222,128,.08); border: 1px solid rgba(74,222,128,.3);
+    border-radius: 14px; padding: 14px 16px; margin: 12px 0 4px; text-align: center;
+  }
+  .contact .mail { font-size: 19px; font-weight: 800; letter-spacing: .01em; }
+  .contact .sub { color: var(--muted); font-size: 13.5px; margin-top: 4px; }
+  .contact a.btn {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 46px;
+    margin-top: 10px; padding: 10px 22px; border-radius: 12px; text-decoration: none;
+    background: linear-gradient(180deg, #fbbf24, #f59e0b); color: #1a1205; font-weight: 800;
+  }
+  details.faq {
+    border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,.03);
+    margin: 10px 0; overflow: hidden;
+  }
+  details.faq summary {
+    cursor: pointer; list-style: none; padding: 13px 44px 13px 14px; font-weight: 700;
+    position: relative; min-height: 46px; display: flex; align-items: center;
+  }
+  details.faq summary::-webkit-details-marker { display: none; }
+  details.faq summary::after {
+    content: "+"; position: absolute; right: 14px; top: 50%; transform: translateY(-50%);
+    font-size: 22px; color: var(--gold); line-height: 1;
+  }
+  details.faq[open] summary::after { content: "–"; }
+  details.faq .a { padding: 0 14px 14px; color: #d6e2f7; border-top: 1px dashed var(--line); padding-top: 10px; }
+  details.faq .a p:first-child { margin-top: 0; }
+  .divider {
+    display: flex; align-items: center; gap: 12px; margin: 34px 0 6px; color: var(--dim);
+    font-size: 12px; letter-spacing: .2em; text-transform: uppercase;
+  }
+  .divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .steps { counter-reset: s; margin: 8px 0; padding: 0; list-style: none; }
+  .steps li { position: relative; padding-left: 34px; margin: 10px 0; }
+  .steps li::before {
+    counter-increment: s; content: counter(s); position: absolute; left: 0; top: 1px;
+    width: 24px; height: 24px; border-radius: 50%; background: rgba(56,189,248,.16);
+    color: var(--cyan); font-weight: 800; font-size: 13px; display: flex; align-items: center; justify-content: center;
+  }
+  footer { text-align: center; color: var(--dim); font-size: 12.5px; margin-top: 26px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 420px) { h1 { font-size: 24px; } .card { padding: 18px 14px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <span class="badge">LUCKY MERGE TD · 운빨 합성 타워 디펜스</span>
+    <h1>고객지원 <span class="en">Support</span></h1>
+    <p class="meta">운영: <b>Jinho Kwon (권진호)</b> · 보통 1~2 영업일 안에 답장드립니다 · Replies within 1–2 business days</p>
+    <nav class="langnav" aria-label="Language">
+      <a href="#ko">🇰🇷 한국어</a>
+      <a href="#en">🇺🇸 English</a>
+    </nav>
+  </header>
+
+  <!-- ===================== 한국어 ===================== -->
+  <section class="card" id="ko" lang="ko">
+    <h2>고객지원 <small>운빨 합성 타워 디펜스 — iOS</small></h2>
+
+    <div class="contact">
+      <div class="sub">문의 · 버그 제보 · 건의</div>
+      <div class="mail"><a href="mailto:tjsghkwlsgh@gmail.com?subject=%5BLucky%20Merge%20TD%5D%20%EB%AC%B8%EC%9D%98">tjsghkwlsgh@gmail.com</a></div>
+      <div class="sub">앱 이름 · 기기(iPhone 모델) · iOS 버전 · 문제가 생긴 상황을 적어 주시면 빠릅니다.</div>
+      <a class="btn" href="mailto:tjsghkwlsgh@gmail.com?subject=%5BLucky%20Merge%20TD%5D%20%EB%AC%B8%EC%9D%98">✉️ 이메일 보내기</a>
+    </div>
+
+    <h3>🎮 게임 소개</h3>
+    <p><strong>운빨 합성 타워 디펜스(Lucky Merge TD)</strong>는 6×3(18칸) 보드에 유닛을 소환하고 같은 유닛끼리 합성해 등급을 올리며, 보드 둘레 4면 트랙으로 몰려오는 몬스터를 막는 <strong>로그라이트 타워 디펜스</strong>입니다.</p>
+    <ul>
+      <li><strong>합성</strong> — 같은 타입·같은 등급 유닛 2개를 합치면 한 등급 위 유닛(타입은 무작위)이 됩니다. 등급은 일반 · 희귀 · 영웅 · 전설 · 신화 5단계, 기본 타입은 궁수 · 서리술사 · 번개술사 · 포격병 · 지휘관 5종입니다.</li>
+      <li><strong>신화 3종</strong> — 전설 재료를 모아 ⚡ 썬더 로드 · 🔥 인페르노 드래곤 · ❄️ 프로스트 퀸을 소환합니다. 같은 신화를 2개 합치면 ★각성(최대 ★5, 별마다 화력 +30%)으로 빈 칸을 되찾습니다.</li>
+      <li><strong>🎰 슬롯머신</strong> — 행운석 60으로 3칸 릴을 돌려 영웅 45% · 전설 40% · 신화 15% (10회 전설 확정 · 20회 신화 확정 천장).</li>
+      <li><strong>무한 웨이브</strong> — WAVE 50을 정복하면 승리, 이후 무한 도전(W51+)에서 변이 웨이브와 원소 공명으로 기록을 이어갑니다.</li>
+      <li><strong>별빛 특성 5종</strong> — 시작 골드, 소환 할인, 기본 공격력, 치명타 확률, 시작 행운석을 판을 넘어 영구히 강화(최대 10레벨).</li>
+    </ul>
+
+    <h3>❓ 자주 묻는 질문</h3>
+
+    <details class="faq" open>
+      <summary>진행 데이터는 어디에 저장되나요?</summary>
+      <div class="a">
+        <p>모든 게임 진행 데이터(최고 웨이브, 별빛, 행운석, 특성, 서약 점수, 상점 기록 등)는 <strong>이용자의 기기 안에만</strong> 저장됩니다. 계정이 없고 개발자 서버로 전송되지 않으므로, 기기를 바꾸거나 앱을 삭제하면 이어서 할 수 있는 데이터가 없습니다.</p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>저장 데이터를 처음부터 다시 시작하고 싶어요 (초기화 방법)</summary>
+      <div class="a">
+        <p>앱 안에 별도의 “전체 초기화” 버튼은 없습니다. <strong>기기에 저장된 모든 게임 데이터를 지우려면 앱을 삭제한 뒤 App Store에서 다시 설치</strong>하세요.</p>
+        <ol class="steps">
+          <li>홈 화면에서 <strong>운빨 합성 타워 디펜스(또는 Lucky Merge TD)</strong> 아이콘을 길게 누릅니다.</li>
+          <li><strong>앱 제거(Remove App)</strong> → <strong>앱 삭제(Delete App)</strong>를 선택합니다.</li>
+          <li>App Store에서 다시 설치하면 처음부터 시작합니다.</li>
+        </ol>
+        <p>※ 앱을 삭제해도 <strong>Apple을 통한 구매 기록</strong>(광고 제거 패스 · 진행 중인 시즌 패스 구독)은 Apple ID에 남아 있으며, 재설치 후 앱이 활성 권한을 다시 확인합니다(아래 “구매 복원” 참고).</p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>결제했는데 아이템이 들어오지 않았어요</summary>
+      <div class="a">
+        <p>먼저 앱을 완전히 종료(홈 화면에서 위로 쓸어 올리기)한 뒤 다시 실행해 주세요.</p>
+        <ul>
+          <li><strong>광고 제거 패스 · 별빛 시즌 패스</strong>: 구매가 확인되면 앱이 자동으로 권한을 복원합니다. 상점 화면에서 보유 표시(✓)를 확인하세요.</li>
+          <li><strong>별빛 팩</strong>: 지급은 구매 직후 한 번만 이루어집니다. 결제는 되었는데 별빛이 늘지 않았다면 Apple 영수증 메일과 함께 위 이메일로 알려 주세요.</li>
+          <li>Apple 계정의 결제 내역은 <strong>설정 → Apple ID → 미디어 및 구입 항목 → 구입 내역</strong>에서 확인할 수 있습니다.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>환불은 어떻게 받나요?</summary>
+      <div class="a">
+        <p>모든 결제는 Apple이 처리하므로, 환불은 <strong>Apple에 직접 요청</strong>해야 합니다. 개발자는 카드 정보를 받지 않으며 직접 환불을 처리할 수 없습니다.</p>
+        <ul>
+          <li>Apple 환불 요청: <a href="https://reportaproblem.apple.com" rel="noopener noreferrer">reportaproblem.apple.com</a></li>
+        </ul>
+        <p>환불 · 구매 관련 문의는 위 이메일로도 도와드릴 수 있습니다.</p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>시즌 패스는 어떻게 되나요?</summary>
+      <div class="a">
+        <p>별빛 시즌 패스는 이번 시즌(7일 단위) 동안 유료 트랙 개방, 10웨이브 마일스톤 프리미엄 보상, 판마다 별빛 +20%를 제공합니다. 구독 상품으로 판매되는 경우, <strong>구독은 Apple ID 설정 → 구독</strong>에서 언제든 해지할 수 있으며, 해지해도 현재 시즌 기간이 끝날 때까지는 적용됩니다.</p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>광고를 보고 보상을 받았는데 들어오지 않았어요 / 광고가 나오지 않아요</summary>
+      <div class="a">
+        <p>리워드 광고(부활 · 무료 슬롯 회전 · 별빛 2배)는 광고를 <strong>끝까지 본 경우에만</strong> 보상이 지급되며, 보상은 판당 각 1회입니다. 중간에 닫으면 보상이 없습니다.</p>
+        <ul>
+          <li>인터넷에 연결되어 있지 않거나 광고 재고가 없으면 광고가 표시되지 않을 수 있습니다.</li>
+          <li>광고 제거 패스를 보유한 경우에는 광고 없이 즉시 보상이 지급됩니다.</li>
+          <li>광고가 나오지 않아도 예외적으로 “테스트 광고”가 표시되는 빌드가 있을 수 있으며, 이는 화면에 그대로 표시됩니다.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>인터넷 연결이 없어도 되나요? 계정이나 로그인이 필요한가요?</summary>
+      <div class="a">
+        <p>게임 플레이 자체는 오프라인에서도 동작합니다. <strong>계정 · 로그인은 없습니다.</strong> 다만 리워드 광고는 인터넷이 필요합니다.</p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>버그를 발견했거나 건의하고 싶어요</summary>
+      <div class="a">
+        <p>결과 화면 → <strong>자세히 보기 → “🐞 이번 판이 이상했다면 알려주세요”</strong>를 눌러 의견을 남길 수 있습니다(기기에 저장됩니다). 직접 전달하고 싶으시면 위 이메일로 <strong>기기 모델 · iOS 버전 · 웨이브 · 상황 설명</strong>을 보내 주세요.</p>
+      </div>
+    </details>
+
+    <h3>📱 지원 기기 · 요구 사항</h3>
+    <ul>
+      <li>iPhone · iOS 16.0 이상</li>
+      <li>세로 화면(포트레이트) 기준으로 설계되었습니다.</li>
+    </ul>
+
+    <h3>📄 관련 문서</h3>
+    <ul>
+      <li><a href="privacy-policy.html">개인정보처리방침</a></li>
+      <li><a href="terms.html">이용약관</a></li>
+    </ul>
+  </section>
+
+  <div class="divider" id="en">English</div>
+
+  <!-- ===================== English ===================== -->
+  <section class="card" lang="en">
+    <h2>Support <small>Lucky Merge TD — iOS</small></h2>
+
+    <div class="contact">
+      <div class="sub">Questions · Bug reports · Feedback</div>
+      <div class="mail"><a href="mailto:tjsghkwlsgh@gmail.com?subject=%5BLucky%20Merge%20TD%5D%20Support">tjsghkwlsgh@gmail.com</a></div>
+      <div class="sub">Please include the app name, your iPhone model, iOS version, and what happened.</div>
+      <a class="btn" href="mailto:tjsghkwlsgh@gmail.com?subject=%5BLucky%20Merge%20TD%5D%20Support">✉️ Email us</a>
+    </div>
+
+    <h3>🎮 About the game</h3>
+    <p><strong>Lucky Merge TD</strong> is a roguelite tower defense game: summon units onto a 6×3 (18-tile) board, merge identical units to raise their tier, and stop monsters advancing along a four-sided track around the board.</p>
+    <ul>
+      <li><strong>Merging</strong> — Merge two units of the same type and tier into one unit of the next tier (random type). Five tiers (Common, Rare, Epic, Legendary, Mythic) and five base types (Archer, Frost Mage, Thunder Mage, Bombardier, Commander).</li>
+      <li><strong>Three Mythic units</strong> — Collect Legendary ingredients to summon ⚡ Thunder Lord, 🔥 Inferno Dragon and ❄️ Frost Queen. Merging two of the same Mythic awakens it (up to ★5, +30% power per star) and frees a tile.</li>
+      <li><strong>🎰 Slot machine</strong> — Spend 60 lucky stones on a 3-reel spin: Epic 45% · Legendary 40% · Mythic 15%, with a ceiling that guarantees Legendary at 10 and Mythic at 20.</li>
+      <li><strong>Endless waves</strong> — Clear Wave 50 to win, then continue into Endless (Wave 51+) with mutation waves and elemental resonance.</li>
+      <li><strong>Five Starlight traits</strong> — Starting gold, summon discount, base attack, crit chance and starting lucky stones, all permanent across runs (up to level 10).</li>
+    </ul>
+
+    <h3>❓ Frequently asked questions</h3>
+
+    <details class="faq" open>
+      <summary>Where is my progress stored?</summary>
+      <div class="a">
+        <p>All game progress (best wave, starlight, lucky stones, traits, season-pass points, shop records) is stored <strong>only on your device</strong>. There are no accounts and nothing is sent to a developer server, so progress cannot be moved to another device or recovered after the app is deleted.</p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>How do I reset my save data?</summary>
+      <div class="a">
+        <p>There is no “reset all” button inside the game. To erase everything stored on the device, <strong>delete the app and reinstall it from the App Store</strong>.</p>
+        <ol class="steps">
+          <li>Touch and hold the <strong>Lucky Merge TD</strong> icon on the Home Screen.</li>
+          <li>Choose <strong>Remove App</strong> → <strong>Delete App</strong>.</li>
+          <li>Reinstall from the App Store to start fresh.</li>
+        </ol>
+        <p>Note: purchases made through Apple (Ad-Free Pass, an active Season Pass subscription) remain with your Apple ID, and the app re-checks active entitlements after reinstalling (see “Restoring purchases” below).</p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>I paid but did not receive my item</summary>
+      <div class="a">
+        <ul>
+          <li>Force-quit the app (swipe up from the bottom on the Home Screen) and reopen it.</li>
+          <li><strong>Ad-Free Pass / Starlight Season Pass</strong>: entitlements are restored automatically once the purchase is confirmed — check for the ✓ owned mark in the shop.</li>
+          <li><strong>Starlight Packs</strong> are granted once right after purchase. If you were charged but starlight did not increase, email us with your Apple receipt.</li>
+          <li>Review your charges in <strong>Settings → Apple ID → Media &amp; Purchases → Purchase History</strong>.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>How do I get a refund?</summary>
+      <div class="a">
+        <p>All payments are processed by Apple, so refunds must be requested from Apple. The developer never receives card details and cannot issue refunds directly.</p>
+        <ul>
+          <li>Request a refund from Apple: <a href="https://reportaproblem.apple.com" rel="noopener noreferrer">reportaproblem.apple.com</a></li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>How does the Season Pass work?</summary>
+      <div class="a">
+        <p>The Starlight Season Pass unlocks the paid track of the Oath (season pass) for the current 7-day season, adds premium rewards at every 10-wave milestone, and gives +20% starlight per run. If sold as a subscription, you can cancel anytime in <strong>Settings → Apple ID → Subscriptions</strong>; access continues until the end of the current season.</p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>I watched an ad but did not get the reward / ads are not showing</summary>
+      <div class="a">
+        <p>Rewarded ads (Revive, Free Slot Spin, Double Starlight) grant a reward only when the ad is <strong>watched to the end</strong>, and only once per run each. Closing early gives no reward. Ads may not be available without an internet connection or when no ad inventory exists. With the Ad-Free Pass, rewards are granted instantly without an ad.</p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>Does it work offline? Do I need an account?</summary>
+      <div class="a">
+        <p>Gameplay works offline. There are <strong>no accounts and no login</strong>. Rewarded ads require an internet connection.</p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>How do I report a bug or send feedback?</summary>
+      <div class="a">
+        <p>On the result screen, open <strong>More → “🐞 Something odd about this run?”</strong> to leave feedback (stored on your device). Or email us with your device model, iOS version, wave, and what happened.</p>
+      </div>
+    </details>
+
+    <h3>📱 Requirements</h3>
+    <ul>
+      <li>iPhone · iOS 16.0 or later</li>
+      <li>Designed for portrait orientation.</li>
+    </ul>
+
+    <h3>📄 Documents</h3>
+    <ul>
+      <li><a href="privacy-policy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    © 2026 Jinho Kwon · Lucky Merge TD · <a href="privacy-policy.html">개인정보처리방침 Privacy</a> · <a href="terms.html">이용약관 Terms</a>
+  </footer>
+</div>
+</body>
+</html>
